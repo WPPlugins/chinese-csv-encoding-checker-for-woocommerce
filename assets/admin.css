@@ -1,0 +1,26 @@
+.cipc-wrap .cipc-form {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 16px;
+	margin: 16px 0;
+	max-width: 720px;
+}
+
+.cipc-wrap .cipc-summary {
+	max-width: 720px;
+	margin: 16px 0;
+}
+
+.cipc-wrap .cipc-summary th {
+	width: 220px;
+}
+
+.cipc-wrap .cipc-issues .cipc-severity-error td:first-child {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.cipc-wrap .cipc-issues .cipc-severity-warning td:first-child {
+	color: #996800;
+	font-weight: 600;
+}
